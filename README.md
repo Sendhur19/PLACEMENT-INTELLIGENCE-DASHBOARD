@@ -64,10 +64,10 @@ It provides insights into student performance, placement status, and factors inf
 |---|---|
 | `YOUR-PROJECT-FILE.pbix` | Power BI project file |
 | `README.md` | Project documentation |
-| `YOUR-PDF-FILENAME.pdf` | PDF containing screenshots of all three dashboard pages |
+| `Project Screenshots.pdf` | PDF containing screenshots of all three dashboard pages |
 
 ## Dashboard Preview
 
 Click below to view all three dashboard pages:
 
-📊 **[View Dashboard Screenshots (PDF)](./YOUR-PDF-FILENAME.pdf)**
+📊 **[View Dashboard Screenshots (PDF)](Project Screenshots.pdf)**
