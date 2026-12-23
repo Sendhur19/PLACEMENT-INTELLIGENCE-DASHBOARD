@@ -4,31 +4,30 @@
 
 The **Placement Intelligence Dashboard** is an interactive Power BI project designed to analyze student academic performance, placement outcomes, salary trends, and career readiness.
 
-It provides insights into student performance, placement status, and factors influencing placement opportunities through interactive visualizations and filters.
+It provides meaningful insights into student performance and placement opportunities through interactive visualizations and filters.
 
 ## Project Objectives
 
 - Analyze overall student placement performance.
 - Evaluate academic performance and skill scores.
 - Understand placement status and placement rates.
-- Compare salary packages across branches.
-- Explore the relationship between internships, certifications, and salary.
-- Identify factors contributing to student career readiness.
+- Compare salary packages across different branches.
+- Explore the impact of internships and certifications on salary.
+- Analyze factors influencing student career readiness.
 
 ## Dashboard Pages
 
 ### 1. Placement Intelligence Dashboard
-- Total students and average CGPA.
-- Highest and average salary packages.
-- Average coding score and internship count.
+- Total students, average CGPA, and salary metrics.
 - Placement status distribution.
-- Average package by college tier and branch.
+- Average package by college tier.
+- Average package by branch.
 - Branch-wise placement rate.
 
 ### 2. Student Performance Analysis
 - Average CGPA by branch.
 - Coding score distribution.
-- Average communication and logical reasoning scores.
+- Communication and logical reasoning scores.
 - Projects completed by students.
 - Internship experience distribution.
 - Study hours distribution.
@@ -44,12 +43,12 @@ It provides insights into student performance, placement status, and factors inf
 
 ## Key Features
 
-- Interactive dashboard with three pages.
+- Three interactive dashboard pages.
 - Branch, Gender, and College Tier filters.
 - KPI cards for important performance metrics.
-- Interactive charts and graphical comparisons.
-- Placement and salary analysis.
-- Academic and skill performance insights.
+- Interactive charts and visual comparisons.
+- Academic performance and placement analysis.
+- Salary and career readiness insights.
 - Consistent blue and white dashboard theme.
 
 ## Tools & Technologies
@@ -58,16 +57,8 @@ It provides insights into student performance, placement status, and factors inf
 - **Power Query** – Data preparation and transformation.
 - **DAX** – Calculated measures and analytical calculations.
 
-## Project Files
-
-| File | Description |
-|---|---|
-| `YOUR-PROJECT-FILE.pbix` | Power BI project file |
-| `README.md` | Project documentation |
-| `Project Screenshots.pdf` | PDF containing screenshots of all three dashboard pages |
-
 ## Dashboard Preview
 
-Click below to view all three dashboard pages:
+Click below to view the PDF containing screenshots of all three dashboard pages.
 
 📊 **[View Dashboard Screenshots (PDF)](Project Screenshots.pdf)**
