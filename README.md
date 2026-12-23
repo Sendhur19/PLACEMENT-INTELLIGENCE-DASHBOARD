@@ -59,6 +59,6 @@ It provides meaningful insights into student performance and placement opportuni
 
 ## Dashboard Preview
 
-Click below to view the PDF containing screenshots of all three dashboard pages.
+Click below to view all three dashboard pages.
 
-📊 **[View Dashboard Screenshots (PDF)](Project Screenshots.pdf)**
+📊 [View Dashboard Screenshots (PDF)](https://github.com/Sendhur19/PLACEMENT-INTELLIGENCE-DASHBOARD/blob/main/Project%20Screenshots.pdf)
